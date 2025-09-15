@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stats - CertiGuard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="topbar">
+    <h2>Stats Dashboard</h2>
+    <button onclick="window.history.back()" class="btn-secondary">⬅ Back</button>
+  </header>
+
+  <section class="stats-section">
+    <h3>Certificate Analytics (Wave Graph)</h3>
+    <div class="stats-container">
+      <canvas id="waveChart"></canvas>
+    </div>
+  </section>
+
+  <footer style="margin-top:20px;text-align:center;opacity:.7;">© 2025 CertiGuard</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="stats.js"></script>
+</body>
+</html>

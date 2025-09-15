@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CertiGuard - AI Anomalies</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">CertiGuard Admin</div>
+    <ul class="menu">
+      <li><a href="admin.html">⬅ Back to Dashboard</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="topbar">
+      <h2>AI Anomalies</h2>
+    </header>
+
+    <section class="section">
+      <h3>Detected Abnormal Activities</h3>
+      <table class="logs-table">
+        <thead>
+          <tr>
+            <th>File</th>
+            <th>Status</th>
+            <th>Scanned By</th>
+            <th>Time</th>
+            <th>Anomaly Score</th>
+          </tr>
+        </thead>
+        <tbody id="anomalyTable">
+          <tr><td colspan="5">No anomalies detected yet.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer style="margin-top:32px;opacity:.7;">© 2025 CertiGuard</footer>
+  </main>
+
+  <script src="anomalies.js"></script>
+</body>
+</html>

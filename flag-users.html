@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CertiGuard - Flag Users</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">CertiGuard Admin</div>
+    <ul class="menu">
+      <li><a href="admin.html">⬅ Back to Dashboard</a></li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="topbar">
+      <h2>Flag Dangerous Users</h2>
+    </header>
+
+    <section class="section">
+      <h3>User Flagging</h3>
+      <table class="logs-table">
+        <thead>
+          <tr>
+            <th>User</th>
+            <th>Last Action</th>
+            <th>Flag</th>
+          </tr>
+        </thead>
+        <tbody id="userFlagTable">
+          <tr><td colspan="3">No suspicious users detected yet.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer style="margin-top:32px;opacity:.7;">© 2025 CertiGuard</footer>
+  </main>
+
+  <script src="flag-users.js"></script>
+</body>
+</html>
